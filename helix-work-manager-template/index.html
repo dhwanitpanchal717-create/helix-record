@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Helix Work Manager</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1E3A8A">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-brand">
+            <span class="brand-logo">H</span>
+            <h1>Helix</h1>
+        </div>
+        <div class="header-actions">
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                <i data-lucide="moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="app-content"></main>
+
+    <nav class="bottom-nav">
+        <button class="nav-item" data-route="dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-route="add-work">
+            <i data-lucide="plus-circle"></i>
+            <span>Add Work</span>
+        </button>
+        <button class="nav-item" data-route="search">
+            <i data-lucide="search"></i>
+            <span>Search</span>
+        </button>
+        <button class="nav-item" data-route="companies">
+            <i data-lucide="building-2"></i>
+            <span>Companies</span>
+        </button>
+        <button class="nav-item" data-route="reports">
+            <i data-lucide="bar-chart-3"></i>
+            <span>Reports</span>
+        </button>
+    </nav>
+
+    <div id="snackbar" class="snackbar" role="alert"></div>
+
+    <script src="js/db.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
